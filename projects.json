@@ -1,5 +1,18 @@
 [
   {
+    "name": "RxJS Visual Grammar",
+    "repo": "hansschenker/rxjs-visual-grammar",
+    "url": "https://netxpert.ch/rxjs-visual-grammar/",
+    "tags": [
+      "rxjs",
+      "visualization",
+      "grammar",
+      "algebra",
+      "teaching"
+    ],
+    "description": "A foundational visual language for the RxJS Machinery: vocabulary, syntax, semantics, visual expressions and their relationship to Algebra. Created with the help of ChatGPT (OpenAI GPT-6.2)."
+  },
+  {
     "name": "RxJS Blueprints",
     "repo": "hansschenker/rxjs-blueprints",
     "url": "https://netxpert.ch/rxjs-blueprints/",
