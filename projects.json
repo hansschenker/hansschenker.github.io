@@ -10,7 +10,7 @@
       "algebra",
       "teaching"
     ],
-    "description": "A foundational visual language for the RxJS Machinery: vocabulary, syntax, semantics, visual expressions and their relationship to Algebra. Created with the help of ChatGPT (OpenAI GPT-6.2)."
+    "description": "A foundational visual language for the RxJS Machinery: vocabulary, syntax, semantics, visual expressions, and Static and Dynamic Combinators (fixed and flexible dataflow). Created with the help of ChatGPT (OpenAI GPT-6.2)."
   },
   {
     "name": "RxJS Blueprints",
