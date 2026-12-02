@@ -7,6 +7,9 @@ hero:
   tagline: Interactive demos, operator references, and tooling for RxJS developers.
 
 features:
+  - title: RxJS Blueprints
+    details: Six visual blueprints for understanding the RxJS Machinery — Source–Sink Duality, Description, Private and Shared Execution, and Cancellation. Created with the help of ChatGPT (OpenAI GPT-6.2).
+    link: https://netxpert.ch/rxjs-blueprints/
   - title: RxJS Type Notation
     details: A 10-page guide to Haskell-inspired, succinct RxJS signatures, with 23 operator entries, explicit timing, cancellation, and sharing policies, and compiler-checked TypeScript examples. Co-authored by ChatGPT.
     link: https://netxpert.ch/rxjs-type-notation/
