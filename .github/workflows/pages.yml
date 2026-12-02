@@ -50,6 +50,29 @@ jobs:
           mkdir -p .vitepress/dist/rxjs-type-notation
           cp -a .notation-source/docs/.vitepress/dist/. .vitepress/dist/rxjs-type-notation/
 
+      - name: Check out RxJS Blueprints
+        uses: actions/checkout@v4
+        with:
+          repository: hansschenker/rxjs-blueprints
+          ref: main
+          path: .blueprints-source
+          persist-credentials: false
+
+      - name: Install blueprint dependencies
+        run: npm ci
+        working-directory: .blueprints-source
+
+      - name: Build and verify RxJS Blueprints
+        run: npm run build
+        working-directory: .blueprints-source
+
+      - name: Include RxJS Blueprints in the portfolio
+        run: |
+          mkdir -p .vitepress/dist/rxjs-blueprints
+          cp -a .blueprints-source/docs/.vitepress/dist/. .vitepress/dist/rxjs-blueprints/
+          test -f .vitepress/dist/rxjs-blueprints/index.html
+          test -f .vitepress/dist/rxjs-blueprints/blueprints/03-shared-execution.svg
+
       - uses: actions/configure-pages@v5
 
       - uses: actions/upload-pages-artifact@v3
