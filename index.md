@@ -7,6 +7,9 @@ hero:
   tagline: Interactive demos, operator references, and tooling for RxJS developers.
 
 features:
+  - title: RxJS Visual Grammar
+    details: A foundational visual language for the RxJS Machinery — vocabulary, syntax, semantics, visual expressions and their relationship to Algebra. Created with the help of ChatGPT (OpenAI GPT-6.2).
+    link: https://netxpert.ch/rxjs-visual-grammar/
   - title: RxJS Blueprints
     details: Six visual blueprints for understanding the RxJS Machinery — Source–Sink Duality, Description, Private and Shared Execution, and Cancellation. Created with the help of ChatGPT (OpenAI GPT-6.2).
     link: https://netxpert.ch/rxjs-blueprints/
