@@ -73,6 +73,29 @@ jobs:
           test -f .vitepress/dist/rxjs-blueprints/index.html
           test -f .vitepress/dist/rxjs-blueprints/blueprints/03-shared-execution.svg
 
+      - name: Check out RxJS Visual Grammar
+        uses: actions/checkout@v4
+        with:
+          repository: hansschenker/rxjs-visual-grammar
+          ref: main
+          path: .grammar-source
+          persist-credentials: false
+
+      - name: Install Visual Grammar dependencies
+        run: npm ci
+        working-directory: .grammar-source
+
+      - name: Build and verify RxJS Visual Grammar
+        run: npm run build
+        working-directory: .grammar-source
+
+      - name: Include RxJS Visual Grammar in the portfolio
+        run: |
+          mkdir -p .vitepress/dist/rxjs-visual-grammar
+          cp -a .grammar-source/docs/.vitepress/dist/. .vitepress/dist/rxjs-visual-grammar/
+          test -f .vitepress/dist/rxjs-visual-grammar/index.html
+          test -f .vitepress/dist/rxjs-visual-grammar/grammar/semantics.html
+
       - uses: actions/configure-pages@v5
 
       - uses: actions/upload-pages-artifact@v3
