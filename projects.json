@@ -1,5 +1,17 @@
 [
   {
+    "name": "RxJS Blueprints",
+    "repo": "hansschenker/rxjs-blueprints",
+    "url": "https://netxpert.ch/rxjs-blueprints/",
+    "tags": [
+      "rxjs",
+      "visualization",
+      "architecture",
+      "teaching"
+    ],
+    "description": "Six visual blueprints for understanding the RxJS Machinery — Source–Sink Duality, Description, Private and Shared Execution, and Cancellation. Created with the help of ChatGPT (OpenAI GPT-6.2)."
+  },
+  {
     "name": "RxJS Type Notation",
     "repo": "hansschenker/rxjs-type-notation",
     "url": "https://netxpert.ch/rxjs-type-notation/",
