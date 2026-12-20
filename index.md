@@ -7,6 +7,9 @@ hero:
   tagline: Interactive demos, operator references, and tooling for RxJS developers.
 
 features:
+  - title: RxJS Operator Decision Tree
+    details: Start with the Observables you have and choose how values should flow. Explore 145 paths to 84 RxJS 7.8.2 APIs, with TypeScript examples and edge cases. Created by Hans Schenker with ChatGPT (OpenAI).
+    link: https://netxpert.ch/rxjs-decision-tree/
   - title: RxJS CSE Glossary
     details: Search 967 terms from 79 repositories behind the RxJS Construction Engine. Explore 67 essential statements and 110 operator cards. Hans Schenker led the research, with ChatGPT (OpenAI) as the main contributor.
     link: https://netxpert.ch/rxjs-cse-glossary/

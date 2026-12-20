@@ -1,5 +1,17 @@
 [
   {
+    "name": "RxJS Operator Decision Tree",
+    "repo": "hansschenker/rxjs-decision-tree",
+    "url": "https://netxpert.ch/rxjs-decision-tree/",
+    "tags": [
+      "rxjs",
+      "operators",
+      "decision-tree",
+      "teaching"
+    ],
+    "description": "Start with the Observables you have and choose how values should flow. Explore 145 paths to 84 RxJS 7.8.2 APIs, with TypeScript examples and edge cases. Created by Hans Schenker with ChatGPT (OpenAI)."
+  },
+  {
     "name": "RxJS CSE Glossary",
     "repo": "hansschenker/rxjs-cse-glossary",
     "url": "https://netxpert.ch/rxjs-cse-glossary/",

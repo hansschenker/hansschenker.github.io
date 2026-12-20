@@ -121,6 +121,32 @@ jobs:
           test -f .vitepress/dist/rxjs-cse-glossary/operators.html
           test -f .vitepress/dist/rxjs-cse-glossary/guide.html
 
+      - name: Check out RxJS Operator Decision Tree
+        uses: actions/checkout@v4
+        with:
+          repository: hansschenker/rxjs-decision-tree
+          ref: main
+          path: .decision-tree-source
+          persist-credentials: false
+
+      - name: Install decision tree dependencies
+        run: npm ci
+        working-directory: .decision-tree-source
+
+      - name: Build and test the decision tree
+        run: npm run check
+        working-directory: .decision-tree-source
+
+      - name: Include the RxJS Operator Decision Tree in the portfolio
+        run: |
+          mkdir -p .vitepress/dist/rxjs-decision-tree
+          cp -a .decision-tree-source/docs/.vitepress/dist/. .vitepress/dist/rxjs-decision-tree/
+          test -f .vitepress/dist/rxjs-decision-tree/index.html
+          test -f .vitepress/dist/rxjs-decision-tree/tree.html
+          test -f .vitepress/dist/rxjs-decision-tree/guide.html
+          test -f .vitepress/dist/rxjs-decision-tree/original-tree-review.html
+          test -f .vitepress/dist/rxjs-decision-tree/decision-tree.html
+
       - uses: actions/configure-pages@v5
 
       - uses: actions/upload-pages-artifact@v3
