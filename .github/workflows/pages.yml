@@ -96,6 +96,31 @@ jobs:
           test -f .vitepress/dist/rxjs-visual-grammar/index.html
           test -f .vitepress/dist/rxjs-visual-grammar/grammar/semantics.html
 
+      - name: Check out RxJS CSE Glossary
+        uses: actions/checkout@v4
+        with:
+          repository: hansschenker/rxjs-cse-glossary
+          ref: main
+          path: .glossary-source
+          persist-credentials: false
+
+      - name: Install glossary dependencies
+        run: npm ci
+        working-directory: .glossary-source
+
+      - name: Build and verify RxJS CSE Glossary
+        run: npm run build
+        working-directory: .glossary-source
+
+      - name: Include RxJS CSE Glossary in the portfolio
+        run: |
+          mkdir -p .vitepress/dist/rxjs-cse-glossary
+          cp -a .glossary-source/docs/.vitepress/dist/. .vitepress/dist/rxjs-cse-glossary/
+          test -f .vitepress/dist/rxjs-cse-glossary/index.html
+          test -f .vitepress/dist/rxjs-cse-glossary/statements.html
+          test -f .vitepress/dist/rxjs-cse-glossary/operators.html
+          test -f .vitepress/dist/rxjs-cse-glossary/guide.html
+
       - uses: actions/configure-pages@v5
 
       - uses: actions/upload-pages-artifact@v3

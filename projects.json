@@ -1,5 +1,18 @@
 [
   {
+    "name": "RxJS CSE Glossary",
+    "repo": "hansschenker/rxjs-cse-glossary",
+    "url": "https://netxpert.ch/rxjs-cse-glossary/",
+    "tags": [
+      "rxjs",
+      "construction-engine",
+      "glossary",
+      "reference",
+      "teaching"
+    ],
+    "description": "Search 967 terms from 79 repositories behind the RxJS Construction Engine. Explore 67 essential statements and 110 operator cards. Hans Schenker led the research, with ChatGPT (OpenAI) as the main contributor."
+  },
+  {
     "name": "RxJS Visual Grammar",
     "repo": "hansschenker/rxjs-visual-grammar",
     "url": "https://netxpert.ch/rxjs-visual-grammar/",
