@@ -7,6 +7,9 @@ hero:
   tagline: Interactive demos, operator references, and tooling for RxJS developers.
 
 features:
+  - title: RxJS Vocabulary
+    details: Explore the Family → Strategy → Parameter table for RxJS 7.8.2. Search 55 strategies across 11 families or filter by 15 parameter categories. Created by Hans Schenker with ChatGPT (OpenAI).
+    link: https://netxpert.ch/rxjs-vocabulary/
   - title: RxJS Operator Decision Tree
     details: Start with the Observables you have and choose how values should flow. Explore 145 paths to 84 RxJS 7.8.2 APIs, with TypeScript examples and edge cases. Created by Hans Schenker with ChatGPT (OpenAI).
     link: https://netxpert.ch/rxjs-decision-tree/

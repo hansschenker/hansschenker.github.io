@@ -147,6 +147,20 @@ jobs:
           test -f .vitepress/dist/rxjs-decision-tree/original-tree-review.html
           test -f .vitepress/dist/rxjs-decision-tree/decision-tree.html
 
+      - name: Check out RxJS Vocabulary
+        uses: actions/checkout@v4
+        with:
+          repository: hansschenker/rxjs-vocabulary
+          ref: main
+          path: .vocabulary-source
+          persist-credentials: false
+
+      - name: Publish the interactive Family → Strategy → Parameter table
+        run: |
+          mkdir -p .vitepress/dist/rxjs-vocabulary
+          cp .vocabulary-source/family-strategy-parameter/RxJS-Family-Strategy-Parameter.html .vitepress/dist/rxjs-vocabulary/index.html
+          test -s .vitepress/dist/rxjs-vocabulary/index.html
+
       - uses: actions/configure-pages@v5
 
       - uses: actions/upload-pages-artifact@v3

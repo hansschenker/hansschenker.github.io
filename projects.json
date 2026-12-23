@@ -1,5 +1,19 @@
 [
   {
+    "name": "RxJS Vocabulary",
+    "repo": "hansschenker/rxjs-vocabulary",
+    "url": "https://netxpert.ch/rxjs-vocabulary/",
+    "tags": [
+      "rxjs",
+      "vocabulary",
+      "strategies",
+      "parameters",
+      "reference",
+      "teaching"
+    ],
+    "description": "Explore the Family → Strategy → Parameter table for RxJS 7.8.2. Search 55 strategies across 11 families or filter by 15 parameter categories. Created by Hans Schenker with ChatGPT (OpenAI)."
+  },
+  {
     "name": "RxJS Operator Decision Tree",
     "repo": "hansschenker/rxjs-decision-tree",
     "url": "https://netxpert.ch/rxjs-decision-tree/",
