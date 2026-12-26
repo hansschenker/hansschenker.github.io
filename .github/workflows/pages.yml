@@ -161,6 +161,20 @@ jobs:
           cp .vocabulary-source/family-strategy-parameter/RxJS-Family-Strategy-Parameter.html .vitepress/dist/rxjs-vocabulary/index.html
           test -s .vitepress/dist/rxjs-vocabulary/index.html
 
+      - name: Check out the RxJS Deep Dive course
+        uses: actions/checkout@v4
+        with:
+          repository: hansschenker/rxjs-deep-dive-course-gpt
+          ref: main
+          path: .course-source
+          persist-credentials: false
+
+      - name: Publish the CF-25 Motion Lab
+        run: |
+          mkdir -p .vitepress/dist/rxjs-deep-dive-course-gpt
+          cp .course-source/labs/CF-25/Motion-Lab.html .vitepress/dist/rxjs-deep-dive-course-gpt/index.html
+          test -s .vitepress/dist/rxjs-deep-dive-course-gpt/index.html
+
       - uses: actions/configure-pages@v5
 
       - uses: actions/upload-pages-artifact@v3

@@ -1,5 +1,19 @@
 [
   {
+    "name": "RxJS Deep Dive · Motion Lab",
+    "repo": "hansschenker/rxjs-deep-dive-course-gpt",
+    "url": "https://netxpert.ch/rxjs-deep-dive-course-gpt/",
+    "tags": [
+      "rxjs",
+      "course",
+      "animation",
+      "state",
+      "time",
+      "frp"
+    ],
+    "description": "Run three RxJS 7.8.2 experiments in your browser. Redirect a moving train, release the accelerator and compare two views of the same reports. Pause at each event to predict what happens next."
+  },
+  {
     "name": "RxJS Vocabulary",
     "repo": "hansschenker/rxjs-vocabulary",
     "url": "https://netxpert.ch/rxjs-vocabulary/",
