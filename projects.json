@@ -1,5 +1,18 @@
 [
   {
+    "name": "RxJS Operator Naming",
+    "repo": "hansschenker/rxjs-operator-renaming",
+    "url": "https://netxpert.ch/rxjs-operator-renaming/",
+    "tags": [
+      "rxjs",
+      "operators",
+      "naming",
+      "vocabulary",
+      "teaching"
+    ],
+    "description": "Start with map, predict the result, then reveal the answer. Explore 62 behavioral roots, 14 modifiers and 16 input forms. Compare 114 RxJS 7.8.2 names with our teaching proposals. Created by Hans Schenker and ChatGPT (OpenAI)."
+  },
+  {
     "name": "RxJS Deep Dive · Motion Lab",
     "repo": "hansschenker/rxjs-deep-dive-course-gpt",
     "url": "https://netxpert.ch/rxjs-deep-dive-course-gpt/",

@@ -175,6 +175,21 @@ jobs:
           cp .course-source/labs/CF-25/Motion-Lab.html .vitepress/dist/rxjs-deep-dive-course-gpt/index.html
           test -s .vitepress/dist/rxjs-deep-dive-course-gpt/index.html
 
+      - name: Check out RxJS Operator Naming
+        uses: actions/checkout@v4
+        with:
+          repository: hansschenker/rxjs-operator-renaming
+          ref: main
+          path: .operator-naming-source
+          persist-credentials: false
+
+      - name: Publish the interactive RxJS Operator Naming lessons
+        run: |
+          mkdir -p .vitepress/dist/rxjs-operator-renaming
+          cp .operator-naming-source/index.html .vitepress/dist/rxjs-operator-renaming/index.html
+          test -s .vitepress/dist/rxjs-operator-renaming/index.html
+          cmp .operator-naming-source/index.html .vitepress/dist/rxjs-operator-renaming/index.html
+
       - uses: actions/configure-pages@v5
 
       - uses: actions/upload-pages-artifact@v3
