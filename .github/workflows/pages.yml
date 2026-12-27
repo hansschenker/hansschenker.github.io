@@ -175,6 +175,13 @@ jobs:
           cp .course-source/labs/CF-25/Motion-Lab.html .vitepress/dist/rxjs-deep-dive-course-gpt/index.html
           test -s .vitepress/dist/rxjs-deep-dive-course-gpt/index.html
 
+      - name: Publish the Earthquakes Lab
+        run: |
+          mkdir -p .vitepress/dist/rxjs-deep-dive-course-gpt/earthquakes
+          cp .course-source/labs/earthquakes/Earthquakes-Lab.html .vitepress/dist/rxjs-deep-dive-course-gpt/earthquakes/index.html
+          test -s .vitepress/dist/rxjs-deep-dive-course-gpt/earthquakes/index.html
+          cmp .course-source/labs/earthquakes/Earthquakes-Lab.html .vitepress/dist/rxjs-deep-dive-course-gpt/earthquakes/index.html
+
       - name: Check out RxJS Operator Naming
         uses: actions/checkout@v4
         with:

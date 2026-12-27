@@ -13,6 +13,9 @@ features:
   - title: RxJS Operator Naming
     details: Start with map, predict the result, then reveal the answer. Explore 62 behavioral roots, 14 modifiers and 16 input forms. Compare 114 RxJS 7.8.2 names with our teaching proposals. Created by Hans Schenker and ChatGPT (OpenAI).
     link: https://netxpert.ch/rxjs-operator-renaming/
+  - title: RxJS Deep Dive · Earthquakes Lab
+    details: Can a lookup finish before you connect? Try eight experiments with two earthquake reports. Compare mergeAll and concatAll, then close the reader at 120 ms and see which lookups finish.
+    link: https://netxpert.ch/rxjs-deep-dive-course-gpt/earthquakes/
   - title: RxJS Deep Dive · Motion Lab
     details: Run three RxJS 7.8.2 experiments in your browser. Redirect a moving train, release the accelerator and compare two views of the same reports. Pause at each event to predict what happens next.
     link: https://netxpert.ch/rxjs-deep-dive-course-gpt/
