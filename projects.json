@@ -1,5 +1,17 @@
 [
   {
+    "name": "RxJS WhatsApp Simulation",
+    "repo": "hansschenker/rxjs-whatsapp",
+    "url": "https://netxpert.ch/rxjs-whatsapp/",
+    "tags": [
+      "rxjs",
+      "messaging",
+      "simulation",
+      "testing"
+    ],
+    "description": "Replay 100 messages, step through a reconnect and compare arrival order with chat order. Can the phone show every message once and still get the conversation wrong?"
+  },
+  {
     "name": "RxJS Operator Naming",
     "repo": "hansschenker/rxjs-operator-renaming",
     "url": "https://netxpert.ch/rxjs-operator-renaming/",

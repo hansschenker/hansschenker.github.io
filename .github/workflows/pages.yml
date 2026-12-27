@@ -190,6 +190,28 @@ jobs:
           test -s .vitepress/dist/rxjs-operator-renaming/index.html
           cmp .operator-naming-source/index.html .vitepress/dist/rxjs-operator-renaming/index.html
 
+      - name: Check out RxJS WhatsApp Simulation
+        uses: actions/checkout@v4
+        with:
+          repository: hansschenker/rxjs-whatsapp
+          ref: main
+          path: .whatsapp-source
+          persist-credentials: false
+
+      - name: Verify and build the 100-message simulation
+        working-directory: .whatsapp-source
+        run: |
+          npm ci --ignore-scripts --no-audit --no-fund
+          npm test
+          node web/build.mjs
+
+      - name: Publish the interactive messaging experiment
+        run: |
+          mkdir -p .vitepress/dist/rxjs-whatsapp
+          cp .whatsapp-source/dist/site/index.html .vitepress/dist/rxjs-whatsapp/index.html
+          test -s .vitepress/dist/rxjs-whatsapp/index.html
+          cmp .whatsapp-source/dist/site/index.html .vitepress/dist/rxjs-whatsapp/index.html
+
       - uses: actions/configure-pages@v5
 
       - uses: actions/upload-pages-artifact@v3

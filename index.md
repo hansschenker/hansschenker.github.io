@@ -7,6 +7,9 @@ hero:
   tagline: Interactive demos, operator references, and tooling for RxJS developers.
 
 features:
+  - title: RxJS WhatsApp Simulation
+    details: Replay 100 messages, step through a reconnect and compare arrival order with chat order. Can the phone show every message once and still get the conversation wrong?
+    link: https://netxpert.ch/rxjs-whatsapp/
   - title: RxJS Operator Naming
     details: Start with map, predict the result, then reveal the answer. Explore 62 behavioral roots, 14 modifiers and 16 input forms. Compare 114 RxJS 7.8.2 names with our teaching proposals. Created by Hans Schenker and ChatGPT (OpenAI).
     link: https://netxpert.ch/rxjs-operator-renaming/
