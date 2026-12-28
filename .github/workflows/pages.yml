@@ -181,6 +181,15 @@ jobs:
           done
           test -s "$target/Our-RxJS-Journey.pdf"
 
+      - name: Verify and publish Pict and RxJS with the five worksheet experiments
+        run: |
+          lesson=.course-source/labs/pict-and-rxjs
+          target=.vitepress/dist/rxjs-deep-dive-course-gpt/pict-and-rxjs
+          node --test "$lesson/lesson.test.mjs"
+          mkdir -p "$target"
+          cp "$lesson/Pict-and-RxJS.html" "$target/index.html"
+          cmp "$lesson/Pict-and-RxJS.html" "$target/index.html"
+
       - name: Publish the CF-25 Motion Lab
         run: |
           target=.vitepress/dist/rxjs-deep-dive-course-gpt/motion
