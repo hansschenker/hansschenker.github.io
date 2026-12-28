@@ -1,5 +1,18 @@
 [
   {
+    "name": "RxJS Animation Lab",
+    "repo": "hansschenker/rxjs-animations",
+    "url": "https://netxpert.ch/rxjs-animations/",
+    "tags": [
+      "rxjs",
+      "animation",
+      "pict",
+      "typescript",
+      "teaching"
+    ],
+    "description": "Will a sea urchin fit in a fish tank? Try five interactive experiments in picture composition, playback and replacement with TypeScript and RxJS 7.8.2."
+  },
+  {
     "name": "RxJS WhatsApp Simulation",
     "repo": "hansschenker/rxjs-whatsapp",
     "url": "https://netxpert.ch/rxjs-whatsapp/",
@@ -88,7 +101,7 @@
       "reference",
       "teaching"
     ],
-    "description": "Search 967 terms from 79 repositories behind the RxJS Construction Engine. Explore 67 essential statements and 110 operator cards. Hans Schenker led the research, with ChatGPT (OpenAI) as the main contributor."
+    "description": "Search the RxJS Construction Engine glossary, explore operator cards and read Essential Statements, including how Pict and RxJS compose pictures over time. Hans Schenker led the research, with ChatGPT (OpenAI) as the main contributor."
   },
   {
     "name": "RxJS Visual Grammar",

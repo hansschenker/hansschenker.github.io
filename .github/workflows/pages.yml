@@ -219,6 +219,22 @@ jobs:
           test -s .vitepress/dist/rxjs-whatsapp/index.html
           cmp .whatsapp-source/dist/site/index.html .vitepress/dist/rxjs-whatsapp/index.html
 
+      - name: Check out the RxJS Animation Lab
+        uses: actions/checkout@v4
+        with:
+          repository: hansschenker/rxjs-animations
+          ref: main
+          path: .animations-source
+          persist-credentials: false
+
+      - name: Verify all five experiments and publish the RxJS Animation Lab
+        run: |
+          (cd .animations-source && node --test test/bundle.test.mjs)
+          mkdir -p .vitepress/dist/rxjs-animations
+          cp .animations-source/index.html .vitepress/dist/rxjs-animations/index.html
+          test -s .vitepress/dist/rxjs-animations/index.html
+          cmp .animations-source/index.html .vitepress/dist/rxjs-animations/index.html
+
       - uses: actions/configure-pages@v5
 
       - uses: actions/upload-pages-artifact@v3

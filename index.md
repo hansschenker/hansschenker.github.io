@@ -7,6 +7,9 @@ hero:
   tagline: Interactive demos, operator references, and tooling for RxJS developers.
 
 features:
+  - title: RxJS Animation Lab
+    details: Will a sea urchin fit in a fish tank? Try five interactive experiments in picture composition, playback and replacement with TypeScript and RxJS 7.8.2.
+    link: https://netxpert.ch/rxjs-animations/
   - title: RxJS WhatsApp Simulation
     details: Replay 100 messages, step through a reconnect and compare arrival order with chat order. Can the phone show every message once and still get the conversation wrong?
     link: https://netxpert.ch/rxjs-whatsapp/
@@ -26,7 +29,7 @@ features:
     details: Start with the Observables you have and choose how values should flow. Explore 145 paths to 84 RxJS 7.8.2 APIs, with TypeScript examples and edge cases. Created by Hans Schenker with ChatGPT (OpenAI).
     link: https://netxpert.ch/rxjs-decision-tree/
   - title: RxJS CSE Glossary
-    details: Search 967 terms from 79 repositories behind the RxJS Construction Engine. Explore 67 essential statements and 110 operator cards. Hans Schenker led the research, with ChatGPT (OpenAI) as the main contributor.
+    details: Search the RxJS Construction Engine glossary, explore operator cards and read Essential Statements, including how Pict and RxJS compose pictures over time. Hans Schenker led the research, with ChatGPT (OpenAI) as the main contributor.
     link: https://netxpert.ch/rxjs-cse-glossary/
   - title: RxJS Visual Grammar
     details: "A foundational visual language for the RxJS Machinery: vocabulary, syntax, semantics, visual expressions, and Static and Dynamic Combinators (fixed and flexible dataflow). Created with the help of ChatGPT (OpenAI GPT-6.2)."
