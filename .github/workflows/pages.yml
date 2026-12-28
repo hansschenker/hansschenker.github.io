@@ -169,11 +169,24 @@ jobs:
           path: .course-source
           persist-credentials: false
 
+      - name: Verify and publish Our RxJS Journey with English captions
+        run: |
+          node .course-source/videos/check-journey.mjs
+          target=.vitepress/dist/rxjs-deep-dive-course-gpt
+          mkdir -p "$target"
+          cp -a .course-source/videos/00/. "$target/"
+          cp .course-source/handouts/Our-RxJS-Journey.pdf "$target/"
+          for file in index.html lesson.css lesson.js poster.jpg Our-RxJS-Journey.{mp4,en.vtt,en.srt}; do
+            cmp ".course-source/videos/00/$file" "$target/$file"
+          done
+          test -s "$target/Our-RxJS-Journey.pdf"
+
       - name: Publish the CF-25 Motion Lab
         run: |
-          mkdir -p .vitepress/dist/rxjs-deep-dive-course-gpt
-          cp .course-source/labs/CF-25/Motion-Lab.html .vitepress/dist/rxjs-deep-dive-course-gpt/index.html
-          test -s .vitepress/dist/rxjs-deep-dive-course-gpt/index.html
+          target=.vitepress/dist/rxjs-deep-dive-course-gpt/motion
+          mkdir -p "$target"
+          cp .course-source/labs/CF-25/Motion-Lab.html "$target/index.html"
+          cmp .course-source/labs/CF-25/Motion-Lab.html "$target/index.html"
 
       - name: Publish the Earthquakes Lab
         run: |

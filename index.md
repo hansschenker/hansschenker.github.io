@@ -7,6 +7,9 @@ hero:
   tagline: Interactive demos, operator references, and tooling for RxJS developers.
 
 features:
+  - title: RxJS Deep Dive · Our RxJS Journey
+    details: Which key should count before the clock ticks? Watch the opening lesson with English captions. Jump to any of eight chapters, from Snake to the two trains in the Motion Lab.
+    link: https://netxpert.ch/rxjs-deep-dive-course-gpt/
   - title: RxJS Animation Lab
     details: Will a sea urchin fit in a fish tank? Try five interactive experiments in picture composition, playback and replacement with TypeScript and RxJS 7.8.2.
     link: https://netxpert.ch/rxjs-animations/
@@ -21,7 +24,7 @@ features:
     link: https://netxpert.ch/rxjs-deep-dive-course-gpt/earthquakes/
   - title: RxJS Deep Dive · Motion Lab
     details: Run three RxJS 7.8.2 experiments in your browser. Redirect a moving train, release the accelerator and compare two views of the same reports. Pause at each event to predict what happens next.
-    link: https://netxpert.ch/rxjs-deep-dive-course-gpt/
+    link: https://netxpert.ch/rxjs-deep-dive-course-gpt/motion/
   - title: RxJS Vocabulary
     details: Explore the Family → Strategy → Parameter table for RxJS 7.8.2. Search 55 strategies across 11 families or filter by 15 parameter categories. Created by Hans Schenker with ChatGPT (OpenAI).
     link: https://netxpert.ch/rxjs-vocabulary/
