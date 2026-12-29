@@ -7,6 +7,9 @@ hero:
   tagline: Interactive demos, operator references, and tooling for RxJS developers.
 
 features:
+  - title: Principles of Reactive Programming in RxJS
+    details: Follow a click, a bank balance and a network request through 31 lessons adapted from Scala. Run the JavaScript examples, predict the output and check your answers.
+    link: https://netxpert.ch/rxjs-principles-of-reactive-programming/
   - title: RxJS Deep Dive · Our RxJS Journey
     details: Which key should count before the clock ticks? Watch the opening lesson with English captions. Jump to any of eight chapters, from Snake to the two trains in the Motion Lab.
     link: https://netxpert.ch/rxjs-deep-dive-course-gpt/

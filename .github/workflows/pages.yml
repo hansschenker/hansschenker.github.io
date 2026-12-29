@@ -257,6 +257,30 @@ jobs:
           test -s .vitepress/dist/rxjs-animations/index.html
           cmp .animations-source/index.html .vitepress/dist/rxjs-animations/index.html
 
+      - name: Check out Principles of Reactive Programming in RxJS
+        uses: actions/checkout@v4
+        with:
+          repository: hansschenker/rxjs-principles-of-reactive-programming
+          ref: main
+          path: .principles-source
+          persist-credentials: false
+
+      - name: Test the lesson examples and build the course
+        working-directory: .principles-source
+        run: |
+          npm ci --ignore-scripts --no-audit --no-fund
+          npm test
+          npm run build:pages
+
+      - name: Include the RxJS course in the portfolio
+        run: |
+          target=.vitepress/dist/rxjs-principles-of-reactive-programming
+          mkdir -p "$target"
+          cp -a .principles-source/.vitepress/dist/. "$target/"
+          test -s "$target/index.html"
+          test -s "$target/lessons/3.1.html"
+          test -s "$target/lessons/6.15.html"
+
       - uses: actions/configure-pages@v5
 
       - uses: actions/upload-pages-artifact@v3
