@@ -1,5 +1,18 @@
 [
   {
+    "name": "RxJS Artifacts",
+    "repo": "hansschenker/rxjs-artifacts",
+    "url": "https://netxpert.ch/rxjs-artifacts/",
+    "tags": [
+      "rxjs",
+      "tables",
+      "operators",
+      "search",
+      "teaching"
+    ],
+    "description": "Find a table by the question you remember. Search for a policy, an operator or a repository, then bookmark the results. Try Family, Policy and Parameterization."
+  },
+  {
     "name": "Principles of Reactive Programming in RxJS",
     "repo": "hansschenker/rxjs-principles-of-reactive-programming",
     "url": "https://netxpert.ch/rxjs-principles-of-reactive-programming/",

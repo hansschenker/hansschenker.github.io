@@ -281,6 +281,23 @@ jobs:
           test -s "$target/lessons/3.1.html"
           test -s "$target/lessons/6.15.html"
 
+      - name: Check out RxJS Artifacts
+        uses: actions/checkout@v4
+        with:
+          repository: hansschenker/rxjs-artifacts
+          ref: main
+          path: .artifacts-source
+          persist-credentials: false
+
+      - name: Verify and publish the searchable RxJS table index
+        run: |
+          (cd .artifacts-source && node build.mjs --check)
+          target=.vitepress/dist/rxjs-artifacts
+          mkdir -p "$target"
+          cp .artifacts-source/index.html "$target/index.html"
+          test -s "$target/index.html"
+          cmp .artifacts-source/index.html "$target/index.html"
+
       - uses: actions/configure-pages@v5
 
       - uses: actions/upload-pages-artifact@v3

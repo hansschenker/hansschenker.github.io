@@ -7,6 +7,9 @@ hero:
   tagline: Interactive demos, operator references, and tooling for RxJS developers.
 
 features:
+  - title: RxJS Artifacts
+    details: Find a table by the question you remember. Search for a policy, an operator or a repository, then bookmark the results. Try Family, Policy and Parameterization.
+    link: https://netxpert.ch/rxjs-artifacts/
   - title: Principles of Reactive Programming in RxJS
     details: Follow a click, a bank balance and a network request through 31 lessons adapted from Scala. Run the JavaScript examples, predict the output and check your answers.
     link: https://netxpert.ch/rxjs-principles-of-reactive-programming/
