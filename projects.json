@@ -10,7 +10,7 @@
       "search",
       "teaching"
     ],
-    "description": "Find a table by the question you remember. Search for a policy, an operator or a repository, then bookmark the results. Try Family, Policy and Parameterization."
+    "description": "Search for a table by topic, operator or repository. Try Family, Policy and Parameterization, or open the Machine-Readable Knowledge Inventory for the underlying data."
   },
   {
     "name": "Principles of Reactive Programming in RxJS",
