@@ -8,7 +8,7 @@ hero:
 
 features:
   - title: Functional Programming 101 with Erik Meijer
-    details: Explore 29 Haskell lessons and 84 exercises. Search transcripts and slides by topic, review the study journal and track your progress across eight layers.
+    details: Find the sections of Graham Hutton’s Programming in Haskell that match each of 29 TU Delft lessons. Search transcripts, slides and 84 exercises, and track eight layers of progress.
     link: https://netxpert.ch/functional-programming-101-erik-meijer/
   - title: RxJS Artifacts
     details: Search for a table by topic, operator or repository. Try Family, Policy and Parameterization, or open the Machine-Readable Knowledge Inventory for the underlying data.

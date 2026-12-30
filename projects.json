@@ -10,7 +10,7 @@
       "teaching",
       "rxjs"
     ],
-    "description": "Explore 29 Haskell lessons and 84 exercises. Search transcripts and slides by topic, review the study journal and track your progress across eight layers."
+    "description": "Find the sections of Graham Hutton’s Programming in Haskell that match each of 29 TU Delft lessons. Search transcripts, slides and 84 exercises, and track eight layers of progress."
   },
   {
     "name": "RxJS Artifacts",
