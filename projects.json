@@ -10,7 +10,7 @@
       "teaching",
       "rxjs"
     ],
-    "description": "Follow 29 TU Delft lessons with Graham Hutton’s Programming in Haskell. Compare map and filter, try GHCi exercises, search 84 homework files and track eight layers of progress."
+    "description": "Follow 29 TU Delft lessons with Graham Hutton’s Programming in Haskell. Compare map and filter, step through foldr, search 84 homework files and track eight layers of progress."
   },
   {
     "name": "RxJS Artifacts",
