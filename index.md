@@ -7,6 +7,9 @@ hero:
   tagline: Interactive demos, operator references, and tooling for RxJS developers.
 
 features:
+  - title: Functional Programming 101 with Erik Meijer
+    details: Explore 29 Haskell lessons and 84 exercises. Search transcripts and slides by topic, review the study journal and track your progress across eight layers.
+    link: https://netxpert.ch/functional-programming-101-erik-meijer/
   - title: RxJS Artifacts
     details: Search for a table by topic, operator or repository. Try Family, Policy and Parameterization, or open the Machine-Readable Knowledge Inventory for the underlying data.
     link: https://netxpert.ch/rxjs-artifacts/

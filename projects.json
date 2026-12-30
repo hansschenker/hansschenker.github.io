@@ -1,5 +1,18 @@
 [
   {
+    "name": "Functional Programming 101 with Erik Meijer",
+    "repo": "hansschenker/functional-programming-101-erik-meijer",
+    "url": "https://netxpert.ch/functional-programming-101-erik-meijer/",
+    "tags": [
+      "haskell",
+      "functional programming",
+      "course",
+      "teaching",
+      "rxjs"
+    ],
+    "description": "Explore 29 Haskell lessons and 84 exercises. Search transcripts and slides by topic, review the study journal and track your progress across eight layers."
+  },
+  {
     "name": "RxJS Artifacts",
     "repo": "hansschenker/rxjs-artifacts",
     "url": "https://netxpert.ch/rxjs-artifacts/",

@@ -16,6 +16,8 @@ concurrency:
 
 jobs:
   build:
+    outputs:
+      fp101x_digest: ${{ steps.fp101x.outputs.digest }}
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v4
@@ -298,6 +300,25 @@ jobs:
           test -s "$target/index.html"
           cmp .artifacts-source/index.html "$target/index.html"
 
+      - name: Check out the FP101x course journal
+        uses: actions/checkout@v4
+        with:
+          repository: hansschenker/functional-programming-101-erik-meijer
+          ref: main
+          path: .fp101x-source
+          persist-credentials: false
+
+      - name: Verify and publish the Haskell course inventory
+        id: fp101x
+        run: |
+          (cd .fp101x-source && node inventory/build.mjs --check)
+          target=.vitepress/dist/functional-programming-101-erik-meijer
+          mkdir -p "$target"
+          cp .fp101x-source/inventory/index.html "$target/index.html"
+          test -s "$target/index.html"
+          cmp .fp101x-source/inventory/index.html "$target/index.html"
+          echo "digest=$(sha256sum "$target/index.html" | cut -d ' ' -f 1)" >> "$GITHUB_OUTPUT"
+
       - uses: actions/configure-pages@v5
 
       - uses: actions/upload-pages-artifact@v3
@@ -313,3 +334,18 @@ jobs:
     steps:
       - uses: actions/deploy-pages@v4
         id: deployment
+
+      - name: Verify the live FP101x inventory on netxpert.ch
+        continue-on-error: true
+        env:
+          EXPECTED: ${{ needs.build.outputs.fp101x_digest }}
+        run: |
+          for attempt in 1 2 3 4 5; do
+            if curl --fail --silent --show-error --location --max-time 15 \
+                "https://netxpert.ch/functional-programming-101-erik-meijer/?deploy=$GITHUB_SHA" -o "$RUNNER_TEMP/fp101x.html" &&
+                echo "$EXPECTED  $RUNNER_TEMP/fp101x.html" | sha256sum --check; then
+              exit 0
+            fi
+            sleep 5
+          done
+          exit 1
