@@ -10,7 +10,7 @@
       "teaching",
       "rxjs"
     ],
-    "description": "Explore 29 TU Delft lessons alongside Graham Hutton’s Programming in Haskell. Try the GHCi practice in First Steps, search 84 exercises and track eight layers of progress."
+    "description": "Follow 29 TU Delft lessons with Graham Hutton’s Programming in Haskell. Replay an edit and reload session in GHCi, search 84 exercises and track eight layers of progress."
   },
   {
     "name": "RxJS Artifacts",
