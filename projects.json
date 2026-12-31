@@ -10,7 +10,7 @@
       "teaching",
       "rxjs"
     ],
-    "description": "Follow 29 TU Delft lessons in chapter and part order alongside Graham Hutton’s Programming in Haskell. Trace one list through a comprehension, a recursive fold and a running accumulator."
+    "description": "Follow 29 TU Delft lessons in chapter and part order alongside Graham Hutton’s Programming in Haskell. Explore the quicksort tree and step through replication, list indexing and membership."
   },
   {
     "name": "RxJS Artifacts",
