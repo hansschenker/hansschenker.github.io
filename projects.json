@@ -10,7 +10,7 @@
       "teaching",
       "rxjs"
     ],
-    "description": "Follow 29 TU Delft lessons in chapter and part order alongside Graham Hutton’s Programming in Haskell. Step through zip to find the next lesson and test whether a list is in order."
+    "description": "Follow 29 TU Delft lessons in chapter and part order alongside Graham Hutton’s Programming in Haskell. Trace one list through a comprehension, a recursive fold and a running accumulator."
   },
   {
     "name": "RxJS Artifacts",
