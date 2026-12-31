@@ -10,7 +10,7 @@
       "teaching",
       "rxjs"
     ],
-    "description": "Follow 29 TU Delft lessons with Graham Hutton’s Programming in Haskell. Try pattern matching, step through zip, compare map and filter, trace foldr and track eight layers of progress."
+    "description": "Follow 29 TU Delft lessons with Graham Hutton’s Programming in Haskell. Trace list comprehensions, compare generators with guards, try zip and foldr, and track eight layers of progress."
   },
   {
     "name": "RxJS Artifacts",
