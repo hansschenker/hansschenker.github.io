@@ -8,7 +8,7 @@ hero:
 
 features:
   - title: Functional Programming 101 with Erik Meijer
-    details: Follow 29 TU Delft lessons in chapter and part order alongside Graham Hutton’s Programming in Haskell. Predict Haskell types in 12 examples, then compare a list of pairs with a pair of lists in GHCi.
+    details: Follow 29 TU Delft lessons in chapter and part order alongside Graham Hutton’s Programming in Haskell. Supply one argument at a time, read the remaining function type and reuse a partially applied function.
     link: https://netxpert.ch/functional-programming-101-erik-meijer/
   - title: RxJS Artifacts
     details: Search for a table by topic, operator or repository. Try Family, Policy and Parameterization, or open the Machine-Readable Knowledge Inventory for the underlying data.
