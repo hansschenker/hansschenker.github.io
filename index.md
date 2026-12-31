@@ -8,7 +8,7 @@ hero:
 
 features:
   - title: Functional Programming 101 with Erik Meijer
-    details: Follow 29 TU Delft lessons with Graham Hutton’s Programming in Haskell. Try pattern matching, compare map and filter, step through foldr and track eight layers of progress.
+    details: Follow 29 TU Delft lessons with Graham Hutton’s Programming in Haskell. Test patterns and guards in GHCi exercises, compare map and filter, trace foldr and track eight layers of progress.
     link: https://netxpert.ch/functional-programming-101-erik-meijer/
   - title: RxJS Artifacts
     details: Search for a table by topic, operator or repository. Try Family, Policy and Parameterization, or open the Machine-Readable Knowledge Inventory for the underlying data.
