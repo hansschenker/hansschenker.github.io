@@ -8,7 +8,7 @@ hero:
 
 features:
   - title: Functional Programming 101 with Erik Meijer
-    details: Follow 29 TU Delft lessons with Graham Hutton’s Programming in Haskell. Trace list comprehensions, compare generators with guards, try zip and foldr, and track eight layers of progress.
+    details: Follow 29 TU Delft lessons in chapter and part order alongside Graham Hutton’s Programming in Haskell. Step through zip to find the next lesson and test whether a list is in order.
     link: https://netxpert.ch/functional-programming-101-erik-meijer/
   - title: RxJS Artifacts
     details: Search for a table by topic, operator or repository. Try Family, Policy and Parameterization, or open the Machine-Readable Knowledge Inventory for the underlying data.
